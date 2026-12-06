@@ -109,7 +109,8 @@
 
   /* about */
   .about{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
-  .about-img{height:520px;border-radius:22px;overflow:hidden}
+  .about-img{border-radius:22px;overflow:hidden}
+  .about-img img{height:auto;object-fit:contain}
   .about h2{font-size:clamp(30px,3.4vw,42px);color:var(--forest);margin-bottom:18px}
   .about p{font-size:17px;color:#4C443C;margin-bottom:16px}
   .about .sign{font-family:'Fraunces',serif;font-style:italic;font-size:22px;color:var(--clay);margin-top:6px}
@@ -165,7 +166,7 @@
 
   @media (max-width:980px){
     .hero,.about,.product{grid-template-columns:1fr}
-    .hero-img{height:420px}.about-img{height:420px}.main-ph{height:480px}
+    .hero-img{height:420px}.main-ph{height:480px}
     .stamp{left:16px;bottom:24px}
     .grid,.why-grid,.rev-grid{grid-template-columns:repeat(2,1fr)}
     .cats{grid-template-columns:repeat(2,1fr)}
